@@ -1,0 +1,6 @@
+2025-11-19 14:41:38,333 | INFO | BasePage | Type into ('id', 'user-name'): 'standard_user'
+2025-11-19 14:41:38,334 | INFO | BasePage | Wait visible: ('id', 'user-name')
+2025-11-19 14:41:38,654 | INFO | BasePage | Type into ('id', 'password'): 'secret_sauce'
+2025-11-19 14:41:38,654 | INFO | BasePage | Wait visible: ('id', 'password')
+2025-11-19 14:41:38,957 | INFO | BasePage | Click: ('id', 'login-button')
+2025-11-19 14:41:38,974 | INFO | BasePage | Wait clickable: ('id', 'login-button')

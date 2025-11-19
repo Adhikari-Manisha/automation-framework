@@ -1,0 +1,4 @@
+2025-11-19 12:07:32,091 | INFO | APIClient | GET https://jsonplaceholder.typicode.com/users
+2025-11-19 12:07:32,188 | INFO | APIClient | POST https://jsonplaceholder.typicode.com/posts payload={'title': 'Automation Title', 'body': 'Body', 'userId': 1}
+2025-11-19 12:07:33,255 | INFO | APIClient | POST https://jsonplaceholder.typicode.com/posts payload={'title': None, 'body': None, 'userId': 'bad'}
+2025-11-19 12:07:33,895 | INFO | APIClient | GET https://jsonplaceholder.typicode.com/users

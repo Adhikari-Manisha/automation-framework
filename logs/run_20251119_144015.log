@@ -1,0 +1,6 @@
+2025-11-19 14:40:15,640 | INFO | APIClient | GET https://jsonplaceholder.typicode.com/users
+2025-11-19 14:40:26,881 | INFO | APIClient | POST https://jsonplaceholder.typicode.com/posts payload={'title': 'Automation Title', 'body': 'Body', 'userId': 1}
+2025-11-19 14:40:27,781 | INFO | APIClient | POST https://jsonplaceholder.typicode.com/posts payload={'title': None, 'body': None, 'userId': 'bad'}
+2025-11-19 14:40:28,112 | INFO | DBClient | Database schema initialized.
+2025-11-19 14:40:28,361 | INFO | DBClient | Database schema initialized.
+2025-11-19 14:40:28,362 | INFO | APIClient | GET https://jsonplaceholder.typicode.com/users
